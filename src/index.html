@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <title>NgBackoffice Lite</title>
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Angular admin dashboard with a resource engine." />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <script>
+      // Set the theme before Angular loads, so there's no flash of the wrong theme.
+      (function () {
+        try {
+          var t = localStorage.getItem('nb-theme') || 'system';
+          if (t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <nb-root></nb-root>
+  </body>
+</html>

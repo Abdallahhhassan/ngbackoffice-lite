@@ -1,0 +1,14 @@
+{
+  "//": "Compiles the framework-free engine core and its tests with plain tsc, so `npm run test:core` needs no Angular.",
+  "compilerOptions": {
+    "strict": true,
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "outDir": "out-core",
+    "rootDir": "src/app/engine/core",
+    "skipLibCheck": true,
+    "types": []
+  },
+  "include": ["src/app/engine/core/**/*.ts"]
+}

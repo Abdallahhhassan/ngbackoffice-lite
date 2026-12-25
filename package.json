@@ -1,0 +1,50 @@
+{
+  "name": "ngbackoffice-lite",
+  "version": "1.0.0",
+  "description": "Free Angular 22 admin dashboard with a resource engine: describe your data once, get the table, the form and the detail page.",
+  "license": "MIT",
+  "keywords": [
+    "angular",
+    "admin",
+    "dashboard",
+    "admin-template",
+    "tailwindcss",
+    "crud",
+    "signals",
+    "zoneless"
+  ],
+  "homepage": "https://abdallahhhassan.gumroad.com/l/ngbackoffice",
+  "engines": {
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
+  },
+  "scripts": {
+    "start": "ng serve",
+    "build": "ng build",
+    "typecheck": "tsc -p tsconfig.app.json --noEmit",
+    "test": "tsc -p tsconfig.core.json && node --test \"tools/test/*.test.mjs\"",
+    "test:ui": "ng test --watch=false",
+    "build:hash": "ng build --configuration hash"
+  },
+  "dependencies": {
+    "@angular/common": "^22.3.0",
+    "@angular/compiler": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/forms": "^22.3.0",
+    "@angular/platform-browser": "^22.3.0",
+    "@angular/router": "^22.3.0",
+    "@fontsource-variable/inter": "^5.3.2",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.8.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.3.0",
+    "@angular/cli": "^22.3.0",
+    "@angular/compiler-cli": "^22.3.0",
+    "@tailwindcss/postcss": "^4.1.0",
+    "jsdom": "^31.3.0",
+    "postcss": "^8.5.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "~6.0.0",
+    "vitest": "^5.1.2"
+  }
+}
