@@ -111,6 +111,9 @@ Lite is the core of NgBackoffice. **[NgBackoffice Pro](https://abdallahhhassan.g
 
 **[Get NgBackoffice Pro on Gumroad →](https://abdallahhhassan.gumroad.com/l/ngbackoffice)**
 
+**Launch offer:** 20% off for the first 10 orders with code `LAUNCH20`
+([open Pro with the discount applied](https://abdallahhhassan.gumroad.com/l/ngbackoffice/LAUNCH20)).
+
 ## License
 
 Lite is MIT licensed (see `LICENSE`): use it in personal and commercial projects, change it, ship it.
